@@ -1,0 +1,578 @@
+[
+ {
+  "text": "Hello",
+  "intent": "greeting"
+ },
+ {
+  "text": "Hi there",
+  "intent": "greeting"
+ },
+ {
+  "text": "Hey",
+  "intent": "greeting"
+ },
+ {
+  "text": "Good morning",
+  "intent": "greeting"
+ },
+ {
+  "text": "Good afternoon everyone",
+  "intent": "greeting"
+ },
+ {
+  "text": "Assalam o alaikum",
+  "intent": "greeting"
+ },
+ {
+  "text": "Salam",
+  "intent": "greeting"
+ },
+ {
+  "text": "Hello, is anyone there",
+  "intent": "greeting"
+ },
+ {
+  "text": "Hi",
+  "intent": "greeting"
+ },
+ {
+  "text": "Hey there",
+  "intent": "greeting"
+ },
+ {
+  "text": "Good evening",
+  "intent": "greeting"
+ },
+ {
+  "text": "Hello team",
+  "intent": "greeting"
+ },
+ {
+  "text": "I want to order 2 pizzas",
+  "intent": "order"
+ },
+ {
+  "text": "Place an order for burgers",
+  "intent": "order"
+ },
+ {
+  "text": "I would like to buy a phone case",
+  "intent": "order"
+ },
+ {
+  "text": "Order please",
+  "intent": "order"
+ },
+ {
+  "text": "Can I purchase two tickets",
+  "intent": "order"
+ },
+ {
+  "text": "Add to cart the blue shirt",
+  "intent": "order"
+ },
+ {
+  "text": "I need to order groceries",
+  "intent": "order"
+ },
+ {
+  "text": "Get me 3 coffees",
+  "intent": "order"
+ },
+ {
+  "text": "Checkout my cart please",
+  "intent": "order"
+ },
+ {
+  "text": "I want to buy shoes",
+  "intent": "order"
+ },
+ {
+  "text": "Please deliver 2 cakes",
+  "intent": "order"
+ },
+ {
+  "text": "Ordering lunch for the office",
+  "intent": "order"
+ },
+ {
+  "text": "Book an appointment for tomorrow",
+  "intent": "appointment"
+ },
+ {
+  "text": "I need to book appointment with the doctor",
+  "intent": "appointment"
+ },
+ {
+  "text": "Schedule a visit please",
+  "intent": "appointment"
+ },
+ {
+  "text": "Reserve a table for Friday",
+  "intent": "appointment"
+ },
+ {
+  "text": "I need a booking for Monday",
+  "intent": "appointment"
+ },
+ {
+  "text": "Appointment please",
+  "intent": "appointment"
+ },
+ {
+  "text": "Book a haircut",
+  "intent": "appointment"
+ },
+ {
+  "text": "Can I schedule a consultation",
+  "intent": "appointment"
+ },
+ {
+  "text": "I want an appointment tomorrow",
+  "intent": "appointment"
+ },
+ {
+  "text": "Any slot available tomorrow",
+  "intent": "appointment"
+ },
+ {
+  "text": "Book me in for Saturday",
+  "intent": "appointment"
+ },
+ {
+  "text": "Appointment for a dental checkup",
+  "intent": "appointment"
+ },
+ {
+  "text": "My router is not working",
+  "intent": "support"
+ },
+ {
+  "text": "The screen arrived broken",
+  "intent": "support"
+ },
+ {
+  "text": "I have a problem with my delivery",
+  "intent": "support"
+ },
+ {
+  "text": "I want to file a complaint",
+  "intent": "support"
+ },
+ {
+  "text": "Please process my refund",
+  "intent": "support"
+ },
+ {
+  "text": "The package was damaged",
+  "intent": "support"
+ },
+ {
+  "text": "I received the wrong item",
+  "intent": "support"
+ },
+ {
+  "text": "There is an error at checkout",
+  "intent": "support"
+ },
+ {
+  "text": "Help me reset my password",
+  "intent": "support"
+ },
+ {
+  "text": "An item is missing from my parcel",
+  "intent": "support"
+ },
+ {
+  "text": "The app keeps crashing",
+  "intent": "support"
+ },
+ {
+  "text": "Please fix my internet connection",
+  "intent": "support"
+ },
+ {
+  "text": "How much is the pizza",
+  "intent": "pricing"
+ },
+ {
+  "text": "What is the price of this shirt",
+  "intent": "pricing"
+ },
+ {
+  "text": "How much does it cost",
+  "intent": "pricing"
+ },
+ {
+  "text": "What are your rates",
+  "intent": "pricing"
+ },
+ {
+  "text": "Any delivery charges",
+  "intent": "pricing"
+ },
+ {
+  "text": "Is there a discount today",
+  "intent": "pricing"
+ },
+ {
+  "text": "Please send a quote",
+  "intent": "pricing"
+ },
+ {
+  "text": "What is the consultation fee",
+  "intent": "pricing"
+ },
+ {
+  "text": "How much for an appointment",
+  "intent": "pricing"
+ },
+ {
+  "text": "Price list please",
+  "intent": "pricing"
+ },
+ {
+  "text": "Any offers today",
+  "intent": "pricing"
+ },
+ {
+  "text": "Charges for home delivery",
+  "intent": "pricing"
+ },
+ {
+  "text": "What are your opening hours",
+  "intent": "hours"
+ },
+ {
+  "text": "What time do you open",
+  "intent": "hours"
+ },
+ {
+  "text": "When do you close",
+  "intent": "hours"
+ },
+ {
+  "text": "Are you open today",
+  "intent": "hours"
+ },
+ {
+  "text": "What are your timings",
+  "intent": "hours"
+ },
+ {
+  "text": "Hours on Sunday please",
+  "intent": "hours"
+ },
+ {
+  "text": "When do you open tomorrow",
+  "intent": "hours"
+ },
+ {
+  "text": "Are you open now",
+  "intent": "hours"
+ },
+ {
+  "text": "What is the closing time",
+  "intent": "hours"
+ },
+ {
+  "text": "Shop timing please",
+  "intent": "hours"
+ },
+ {
+  "text": "Open on weekends",
+  "intent": "hours"
+ },
+ {
+  "text": "What are your hours",
+  "intent": "hours"
+ },
+ {
+  "text": "Where are you located",
+  "intent": "location"
+ },
+ {
+  "text": "Address please",
+  "intent": "location"
+ },
+ {
+  "text": "Send your location",
+  "intent": "location"
+ },
+ {
+  "text": "I need directions to your shop",
+  "intent": "location"
+ },
+ {
+  "text": "How to reach your shop",
+  "intent": "location"
+ },
+ {
+  "text": "Map pin please",
+  "intent": "location"
+ },
+ {
+  "text": "Any branch near me",
+  "intent": "location"
+ },
+ {
+  "text": "Where is your office",
+  "intent": "location"
+ },
+ {
+  "text": "Located in which area",
+  "intent": "location"
+ },
+ {
+  "text": "Please send your address",
+  "intent": "location"
+ },
+ {
+  "text": "Nearest branch location",
+  "intent": "location"
+ },
+ {
+  "text": "How do I get there",
+  "intent": "location"
+ },
+ {
+  "text": "Cancel my order",
+  "intent": "cancel"
+ },
+ {
+  "text": "Cancel my appointment",
+  "intent": "cancel"
+ },
+ {
+  "text": "Cancellation please",
+  "intent": "cancel"
+ },
+ {
+  "text": "Call off the booking",
+  "intent": "cancel"
+ },
+ {
+  "text": "Never mind, cancel that",
+  "intent": "cancel"
+ },
+ {
+  "text": "Stop my subscription",
+  "intent": "cancel"
+ },
+ {
+  "text": "Cancel please",
+  "intent": "cancel"
+ },
+ {
+  "text": "I want to cancel",
+  "intent": "cancel"
+ },
+ {
+  "text": "Drop my reservation",
+  "intent": "cancel"
+ },
+ {
+  "text": "Please cancel the delivery",
+  "intent": "cancel"
+ },
+ {
+  "text": "Cancel my table booking",
+  "intent": "cancel"
+ },
+ {
+  "text": "Undo my order",
+  "intent": "cancel"
+ },
+ {
+  "text": "Talk to a human",
+  "intent": "human"
+ },
+ {
+  "text": "Human agent please",
+  "intent": "human"
+ },
+ {
+  "text": "I want a real person",
+  "intent": "human"
+ },
+ {
+  "text": "Connect me to a representative",
+  "intent": "human"
+ },
+ {
+  "text": "Customer service number please",
+  "intent": "human"
+ },
+ {
+  "text": "Agent please",
+  "intent": "human"
+ },
+ {
+  "text": "Someone real please",
+  "intent": "human"
+ },
+ {
+  "text": "Call me back",
+  "intent": "human"
+ },
+ {
+  "text": "I want to speak to someone",
+  "intent": "human"
+ },
+ {
+  "text": "Connect me to the support team",
+  "intent": "human"
+ },
+ {
+  "text": "Human please",
+  "intent": "human"
+ },
+ {
+  "text": "Talk to a human about my order",
+  "intent": "human"
+ },
+ {
+  "text": "Thank you",
+  "intent": "thanks"
+ },
+ {
+  "text": "Thanks a lot",
+  "intent": "thanks"
+ },
+ {
+  "text": "Thank you so much",
+  "intent": "thanks"
+ },
+ {
+  "text": "Shukriya",
+  "intent": "thanks"
+ },
+ {
+  "text": "Great service",
+  "intent": "thanks"
+ },
+ {
+  "text": "Appreciated",
+  "intent": "thanks"
+ },
+ {
+  "text": "Thanks for the help",
+  "intent": "thanks"
+ },
+ {
+  "text": "Thank you for the quick delivery",
+  "intent": "thanks"
+ },
+ {
+  "text": "Many thanks",
+  "intent": "thanks"
+ },
+ {
+  "text": "Thanks",
+  "intent": "thanks"
+ },
+ {
+  "text": "Thank you team",
+  "intent": "thanks"
+ },
+ {
+  "text": "Really appreciated",
+  "intent": "thanks"
+ },
+ {
+  "text": "Goodbye",
+  "intent": "goodbye"
+ },
+ {
+  "text": "Bye",
+  "intent": "goodbye"
+ },
+ {
+  "text": "See you tomorrow",
+  "intent": "goodbye"
+ },
+ {
+  "text": "That is all",
+  "intent": "goodbye"
+ },
+ {
+  "text": "That is all, thanks",
+  "intent": "goodbye"
+ },
+ {
+  "text": "Bye for now",
+  "intent": "goodbye"
+ },
+ {
+  "text": "See you soon",
+  "intent": "goodbye"
+ },
+ {
+  "text": "Goodbye and thanks",
+  "intent": "goodbye"
+ },
+ {
+  "text": "Done",
+  "intent": "goodbye"
+ },
+ {
+  "text": "That is all for today",
+  "intent": "goodbye"
+ },
+ {
+  "text": "Bye bye",
+  "intent": "goodbye"
+ },
+ {
+  "text": "See you later",
+  "intent": "goodbye"
+ },
+ {
+  "text": "asdf qwer",
+  "intent": "unknown"
+ },
+ {
+  "text": "What is the weather in Karachi",
+  "intent": "unknown"
+ },
+ {
+  "text": "Who won the match yesterday",
+  "intent": "unknown"
+ },
+ {
+  "text": "Send me the catalogue",
+  "intent": "unknown"
+ },
+ {
+  "text": "Do you sell laptops",
+  "intent": "unknown"
+ },
+ {
+  "text": "What is your name",
+  "intent": "unknown"
+ },
+ {
+  "text": "Happy birthday",
+  "intent": "unknown"
+ },
+ {
+  "text": "Ok",
+  "intent": "unknown"
+ },
+ {
+  "text": "Yes",
+  "intent": "unknown"
+ },
+ {
+  "text": "Hmm",
+  "intent": "unknown"
+ },
+ {
+  "text": "Random text here",
+  "intent": "unknown"
+ },
+ {
+  "text": "12345",
+  "intent": "unknown"
+ }
+]
